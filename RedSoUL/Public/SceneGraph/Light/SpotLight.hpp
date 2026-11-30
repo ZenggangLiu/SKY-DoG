@@ -38,7 +38,7 @@ class SceneObject;
 
 /// 聚光灯光源:
 ///
-/// Eye👀__             🔦TORCH
+/// Eye👀__              🔦TORCH
 ///     |\    |N        *
 ///       \   |       * ωi    *
 ///     ωo \  |     *       * l
@@ -55,7 +55,7 @@ class SceneObject;
 /// λ(ω)为聚光灯的光强的分布函数
 ///
 /// 对于观测点P, 沿着ωi方向输入的光亮度为: 只有单一方向l(ωl)上有光输入
-/// Li(P, ωi) = Le(ωl) * δ(ωi - ωl) NOTE: 光源方向l(ωl)与ωi反向。即, 从BULB出发指向观测点P
+/// Li(P, ωi) = Le(ωl) * δ(ωi - ωl) NOTE: 光源方向l(ωl)与ωi反向。即, 从TORCH出发指向观测点P
 ///
 /// 对于观测点P, 沿着ωo方向的输出光亮度为: NOTE: 下面所有方向都从P点出发, 并只有l(ωl)方向有光
 ///
@@ -86,7 +86,7 @@ class SceneObject;
 /// TORCH: Lo(P, ωo) = ───────── * λ(ωl) * fr(P, -ωl, ωo) * dot(-ωl, N) * V(P, -ωl)
 ///                       d*d
 ///
-class Spotight : public RangedLight
+class SpotLight : public RangedLight
 {
 public:
     float
@@ -133,7 +133,7 @@ protected:
     destroy (
         ObjectMarker * & marker_object);
 
-    Spotight (
+    SpotLight (
         SceneObject & marker_owner,
         const float_3 light_color,
         const float   light_intensity,
@@ -142,12 +142,12 @@ protected:
         const float   light_range,
         const bool    does_cast_shadow);
 
-    ~Spotight ();
+    ~SpotLight ();
 
-    Spotight (
-        const Spotight &) = delete;
-    Spotight & operator = (
-        const Spotight &) = delete;
+    SpotLight (
+        const SpotLight &) = delete;
+    SpotLight & operator = (
+        const SpotLight &) = delete;
 
 
 private:

@@ -10,25 +10,25 @@
 
 
 DEFINE_MARKER_TYPE_INFO(
-    Spotight, Spotight::create, Spotight::destroy, false);
+    SpotLight, SpotLight::create, SpotLight::destroy, false);
 
 
 float
-Spotight::inner_falloff_angle () const
+SpotLight::inner_falloff_angle () const
 {
     return m_inner_angle_degs;
 }
 
 
 float
-Spotight::outer_falloff_angle () const
+SpotLight::outer_falloff_angle () const
 {
     return m_outer_angle_degs;
 }
 
 
 void
-Spotight::set_falloff_angles (
+SpotLight::set_falloff_angles (
     const float inner_angle_degs,
     const float outer_angle_degs)
 {
@@ -44,17 +44,17 @@ Spotight::set_falloff_angles (
 
 
 ObjectMarker *
-Spotight::create (
+SpotLight::create (
     SceneObject & marker_owner)
 {
     /// 申请内存
     void* const new_marker =
-        BlockAllocator<Spotight, INIT_POINT_LIGHT_COUNT>::ref().allocate();
+        BlockAllocator<SpotLight, INIT_POINT_LIGHT_COUNT>::ref().allocate();
     if (new_marker)
     {
         /// 构建实例
         new(new_marker)
-            Spotight(marker_owner, float_3::ONE, 1.0f, 21.8f, 30.0f, 10.0f, true);
+            SpotLight(marker_owner, float_3::ONE, 1.0f, 21.8f, 30.0f, 10.0f, true);
     }
 
     return (ObjectMarker*)new_marker;
@@ -62,17 +62,17 @@ Spotight::create (
 
 
 bool
-Spotight::destroy (
+SpotLight::destroy (
     ObjectMarker * & marker_object)
 {
     RUNTIME_ASSERT(marker_object, "Marker can not be NULL!!");
 
-    Spotight * const light = (Spotight*)marker_object;
+    SpotLight * const light = (SpotLight*)marker_object;
     /// 调用析构函数
-    light->~Spotight();
+    light->~SpotLight();
     /// 释放内存
     const bool opcode =
-        BlockAllocator<Spotight, INIT_POINT_LIGHT_COUNT>::ref().deallocate(
+        BlockAllocator<SpotLight, INIT_POINT_LIGHT_COUNT>::ref().deallocate(
             marker_object);
     /// 清除参考
     marker_object = nullptr;
@@ -80,7 +80,7 @@ Spotight::destroy (
 }
 
 
-Spotight::Spotight (
+SpotLight::SpotLight (
     SceneObject & marker_owner,
     const float_3 light_color,
     const float   light_intensity,
@@ -96,7 +96,7 @@ Spotight::Spotight (
 }
 
 
-Spotight::~Spotight ()
+SpotLight::~SpotLight ()
 {
 
 }
