@@ -22,17 +22,17 @@ SceneObject::next_marker_message_id ()
 }
 
 
-const GameScene &
+const RenderScene &
 SceneObject::owner_scene () const
 {
     return m_owner_scene;
 }
 
 
-GameScene &
+RenderScene &
 SceneObject::owner_scene ()
 {
-    return const_cast<GameScene&>(((const SceneObject*)this)->owner_scene());
+    return const_cast<RenderScene&>(((const SceneObject*)this)->owner_scene());
 }
 
 
@@ -176,7 +176,7 @@ SceneObject::trigger_message (
 
 
 SceneObject::SceneObject (
-    GameScene * const   owner_scene,
+    RenderScene * const owner_scene,
     SceneObject * const father_object)
 :
     m_owner_scene(*owner_scene),

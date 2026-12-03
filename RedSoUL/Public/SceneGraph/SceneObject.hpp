@@ -38,10 +38,10 @@
 #include "Text/StaticStringId.hpp"
 
 
-class GameScene;
 class ObjectMarker;
 class OrthogonalCamera;
 class PerspectiveCamera;
+class RenderScene;
 class TransformMarker;
 
 
@@ -129,10 +129,10 @@ public:
     next_marker_message_id ();
 
     /// 获取所属关卡
-    const GameScene &
+    const RenderScene &
     owner_scene () const;
 
-    GameScene &
+    RenderScene &
     owner_scene ();
 
     /// 获取空间变换属性
@@ -191,14 +191,14 @@ public:
 
 private:
     /// 构造一个物体
-    /// NOTE: 只由GameScene::create_object()创建。可以确保owner_scene始终有效
+    /// NOTE: 只由RenderScene::create_object()创建。可以确保owner_scene始终有效
     ///
     /// @param[in]   owner_scene
     ///      所有者(关卡, 不可为nullptr)
     /// @param[in]   father_object
     ///      父节点(如果无, 设置为nullptr)
     SceneObject (
-        GameScene * const   owner_scene,
+        RenderScene * const owner_scene,
         SceneObject * const father_object);
 
     ~SceneObject ();
@@ -229,7 +229,7 @@ private:
         const StaticStringIdT name_id);
 
 private:
-    friend class GameScene;
+    friend class RenderScene;
 
     struct MessageKey
     {
@@ -308,7 +308,7 @@ private:
     MessageTableT   ms_message_table;
 
     /// 所属关卡
-    GameScene &     m_owner_scene;
+    RenderScene &   m_owner_scene;
     // === 属性列表(至少一个|24/32字节|8字节对齐) === //
     MarkerListT     m_marker_list;
     /// 物体的名称Id: 32位/64位(4/8字节)

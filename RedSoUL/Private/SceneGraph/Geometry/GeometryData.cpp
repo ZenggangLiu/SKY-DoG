@@ -3,6 +3,7 @@
 #include "Memory/BlockAllocator.hpp"
 #include "Render/RenderMeshDepot.hpp"
 #include "SceneGraph/MarkerTypeDepot.hpp" /// DEFINE_MARKER_TYPE_INFO
+#include "SceneGraph/RenderScene.hpp"
 #include "SceneGraph/SceneObject.hpp"
 /// Self header
 #include "SceneGraph/Geometry/GeometryData.hpp"
@@ -107,11 +108,13 @@ GeometryData::GeometryData (
     SuperT(marker_owner, ms_type_info.marker_name_id()),
     m_geometry_id(geometry_id)
 {
-
+    /// 注册几何数据
+    m_marker_owner.owner_scene().register_geometry_data(m_marker_owner);
 }
 
 
 GeometryData::~GeometryData ()
 {
-
+    /// 注销几何数据
+    m_marker_owner.owner_scene().unregister_geometry_data(m_marker_owner);
 }

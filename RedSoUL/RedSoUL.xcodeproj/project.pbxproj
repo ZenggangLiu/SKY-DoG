@@ -67,6 +67,8 @@
 		BD1F52F330ABF67400FD10A0 /* HashUtilities.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD1F52F130ABF67400FD10A0 /* HashUtilities.cpp */; };
 		BD1F52F530ADB90B00FD10A0 /* TextureUtilities.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD1F52F430ADB90B00FD10A0 /* TextureUtilities.cpp */; };
 		BD1F52F630ADB90B00FD10A0 /* TextureUtilities.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD1F52F430ADB90B00FD10A0 /* TextureUtilities.cpp */; };
+		BD1F52F830BEBD8300FD10A0 /* RenderScene.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */; };
+		BD1F52F930BEBD8300FD10A0 /* RenderScene.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */; };
 		BD326EC72F3B32F0007EE8EC /* CommonDefines.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD326EC42F3B32F0007EE8EC /* CommonDefines.hpp */; };
 		BD326ECC2F3BFC80007EE8EC /* CommonDefines.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD326EC42F3B32F0007EE8EC /* CommonDefines.hpp */; };
 		BD326ED82F3C24A5007EE8EC /* RuntimeAssert.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD326ED72F3C24A5007EE8EC /* RuntimeAssert.hpp */; };
@@ -329,10 +331,8 @@
 		BDBE04DB309C358A00731DC4 /* RenderDeviceFactory.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BDBE04D9309C358A00731DC4 /* RenderDeviceFactory.hpp */; };
 		BDBE04DD309C930200731DC4 /* RenderDeviceDesc.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BDBE04DC309C930200731DC4 /* RenderDeviceDesc.hpp */; };
 		BDBE04DE309C930200731DC4 /* RenderDeviceDesc.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BDBE04DC309C930200731DC4 /* RenderDeviceDesc.hpp */; };
-		BDC05CAD2FC56EF4005CCA1C /* GameScene.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BDC05CAC2FC56EF4005CCA1C /* GameScene.hpp */; };
-		BDC05CAE2FC56EF4005CCA1C /* GameScene.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BDC05CAC2FC56EF4005CCA1C /* GameScene.hpp */; };
-		BDC05CB02FC59D5F005CCA1C /* GameScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDC05CAF2FC59D5F005CCA1C /* GameScene.cpp */; };
-		BDC05CB12FC59D5F005CCA1C /* GameScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDC05CAF2FC59D5F005CCA1C /* GameScene.cpp */; };
+		BDC05CB02FC59D5F005CCA1C /* RenderScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDC05CAF2FC59D5F005CCA1C /* RenderScene.cpp */; };
+		BDC05CB12FC59D5F005CCA1C /* RenderScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDC05CAF2FC59D5F005CCA1C /* RenderScene.cpp */; };
 		BDC05CB32FC59E16005CCA1C /* ObjectMarker.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDC05CB22FC59E16005CCA1C /* ObjectMarker.cpp */; };
 		BDC05CB42FC59E16005CCA1C /* ObjectMarker.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDC05CB22FC59E16005CCA1C /* ObjectMarker.cpp */; };
 		BDC17A793092EAE40013738D /* HashedStringId.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BDC17A783092EAE30013738D /* HashedStringId.hpp */; };
@@ -438,6 +438,7 @@
 		BD1F52EA30A3187100FD10A0 /* DeviceTextureUtilities.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = DeviceTextureUtilities.cpp; path = Private/Render/Backend/DeviceTextureUtilities.cpp; sourceTree = "<group>"; };
 		BD1F52F130ABF67400FD10A0 /* HashUtilities.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = HashUtilities.cpp; path = Private/Hashing/HashUtilities.cpp; sourceTree = "<group>"; };
 		BD1F52F430ADB90B00FD10A0 /* TextureUtilities.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = TextureUtilities.cpp; path = Private/Render/TextureUtilities.cpp; sourceTree = "<group>"; };
+		BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = RenderScene.hpp; path = Public/SceneGraph/RenderScene.hpp; sourceTree = "<group>"; };
 		BD326EC42F3B32F0007EE8EC /* CommonDefines.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = CommonDefines.hpp; path = Public/Common/CommonDefines.hpp; sourceTree = "<group>"; };
 		BD326ED72F3C24A5007EE8EC /* RuntimeAssert.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = RuntimeAssert.hpp; path = Public/Assert/RuntimeAssert.hpp; sourceTree = "<group>"; };
 		BD326EDA2F3C2625007EE8EC /* CompilerDefines.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = CompilerDefines.hpp; path = Public/Common/CompilerDefines.hpp; sourceTree = "<group>"; };
@@ -575,8 +576,7 @@
 		BDB47ACA3071F86F00BE2867 /* HemiSphereSampler.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = HemiSphereSampler.cpp; path = Private/Sampler/HemiSphereSampler.cpp; sourceTree = "<group>"; };
 		BDBE04D9309C358A00731DC4 /* RenderDeviceFactory.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = RenderDeviceFactory.hpp; path = Private/Render/Backend/RenderDeviceFactory.hpp; sourceTree = "<group>"; };
 		BDBE04DC309C930200731DC4 /* RenderDeviceDesc.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = RenderDeviceDesc.hpp; path = Private/Render/Backend/RenderDeviceDesc.hpp; sourceTree = "<group>"; };
-		BDC05CAC2FC56EF4005CCA1C /* GameScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = GameScene.hpp; path = Public/SceneGraph/GameScene.hpp; sourceTree = "<group>"; };
-		BDC05CAF2FC59D5F005CCA1C /* GameScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = GameScene.cpp; path = Private/SceneGraph/GameScene.cpp; sourceTree = "<group>"; };
+		BDC05CAF2FC59D5F005CCA1C /* RenderScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = RenderScene.cpp; path = Private/SceneGraph/RenderScene.cpp; sourceTree = "<group>"; };
 		BDC05CB22FC59E16005CCA1C /* ObjectMarker.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = ObjectMarker.cpp; path = Private/SceneGraph/ObjectMarker.cpp; sourceTree = "<group>"; };
 		BDC17A783092EAE30013738D /* HashedStringId.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = HashedStringId.hpp; path = Public/DataType/HashedStringId.hpp; sourceTree = "<group>"; };
 		BDC17A7E3098325E0013738D /* SoULRender.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = SoULRender.hpp; path = Public/Render/SoULRender.hpp; sourceTree = "<group>"; };
@@ -759,8 +759,8 @@
 				BD72C0CC2FD2E38900491766 /* Camera */,
 				BDB47A93304ECB6900BE2867 /* Geometry */,
 				BDA3D1B62FFA5FC9001075BB /* Light */,
-				BDC05CAC2FC56EF4005CCA1C /* GameScene.hpp */,
 				BD5510002FB91E0000110001 /* ObjectMarker.hpp */,
+				BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */,
 				BD5510032FB91E0000110001 /* SceneObject.hpp */,
 				BD5510062FB91E0000110001 /* TransformMarker.hpp */,
 				BD72C0C92FCFEFBA00491766 /* TransformType.hpp */,
@@ -775,7 +775,7 @@
 				BD3F04A12FE7F19B0062ACC2 /* Camera */,
 				BDB47A97304ECB9300BE2867 /* Geometry */,
 				BDA3D1BD2FFA61AD001075BB /* Light */,
-				BDC05CAF2FC59D5F005CCA1C /* GameScene.cpp */,
+				BDC05CAF2FC59D5F005CCA1C /* RenderScene.cpp */,
 				BD54E2252FC07755009DBD8C /* MarkerTypeDepot.hpp */,
 				BD54E2282FC1606B009DBD8C /* MarkerTypeDepot.cpp */,
 				BDC05CB22FC59E16005CCA1C /* ObjectMarker.cpp */,
@@ -1278,7 +1278,6 @@
 				BDA3D236303C218C001075BB /* RTextureFile.hpp in Headers */,
 				BD58B0EB2F5BA1790024C670 /* StaticStringDepot.hpp in Headers */,
 				BD8FB80B2F7F6EF000EE67B4 /* RenderMeshId.hpp in Headers */,
-				BDC05CAD2FC56EF4005CCA1C /* GameScene.hpp in Headers */,
 				BDA896202F714B9400B0683B /* Quaternion.hpp in Headers */,
 				BD1F52D330A012E400FD10A0 /* RenderDevice.hpp in Headers */,
 				BDC9CB0D2F96324D0042BF24 /* FileHandle.hpp in Headers */,
@@ -1323,6 +1322,7 @@
 				BD58B0832F4EECE10024C670 /* ThreadDefines.hpp in Headers */,
 				BDC9CB262F978AFF0042BF24 /* Layout_Pos_Colr_Uv.hpp in Headers */,
 				BDA3D1D1300111FA001075BB /* SpotLight.hpp in Headers */,
+				BD1F52F830BEBD8300FD10A0 /* RenderScene.hpp in Headers */,
 				BDC9CB462F9C7E7E0042BF24 /* RMeshHead_v1.0.hpp in Headers */,
 				BDA3D1BB2FFA6132001075BB /* LightMarker.hpp in Headers */,
 				BDC9CB012F94DD580042BF24 /* NativeReadStream.hpp in Headers */,
@@ -1409,7 +1409,6 @@
 				BDA3D237303C218C001075BB /* RTextureFile.hpp in Headers */,
 				BD58B0EC2F5BA1790024C670 /* StaticStringDepot.hpp in Headers */,
 				BD8FB80C2F7F6EF000EE67B4 /* RenderMeshId.hpp in Headers */,
-				BDC05CAE2FC56EF4005CCA1C /* GameScene.hpp in Headers */,
 				BDA896212F714B9400B0683B /* Quaternion.hpp in Headers */,
 				BD1F52D430A012E400FD10A0 /* RenderDevice.hpp in Headers */,
 				BDC9CB0E2F96324D0042BF24 /* FileHandle.hpp in Headers */,
@@ -1454,6 +1453,7 @@
 				BD58B0842F4EECE10024C670 /* ThreadDefines.hpp in Headers */,
 				BDC9CB272F978AFF0042BF24 /* Layout_Pos_Colr_Uv.hpp in Headers */,
 				BDA3D1D2300111FA001075BB /* SpotLight.hpp in Headers */,
+				BD1F52F930BEBD8300FD10A0 /* RenderScene.hpp in Headers */,
 				BDC9CB472F9C7E7E0042BF24 /* RMeshHead_v1.0.hpp in Headers */,
 				BDA3D1BC2FFA6132001075BB /* LightMarker.hpp in Headers */,
 				BDC9CB022F94DD580042BF24 /* NativeReadStream.hpp in Headers */,
@@ -1643,7 +1643,7 @@
 				BDA3D1FF3020A021001075BB /* Half.cpp in Sources */,
 				BDA3D1DA30024448001075BB /* SunLight.cpp in Sources */,
 				BDA3D21330230E3D001075BB /* HdrColor.cpp in Sources */,
-				BDC05CB12FC59D5F005CCA1C /* GameScene.cpp in Sources */,
+				BDC05CB12FC59D5F005CCA1C /* RenderScene.cpp in Sources */,
 				BD8FB8402F85112900EE67B4 /* Triangle3D.cpp in Sources */,
 				BD58B0F12F5BB84C0024C670 /* StaticString.cpp in Sources */,
 				BD72C0C62FCADA6A00491766 /* TransformData.cpp in Sources */,
@@ -1719,7 +1719,7 @@
 				BDA3D1FE3020A021001075BB /* Half.cpp in Sources */,
 				BDA3D1D930024448001075BB /* SunLight.cpp in Sources */,
 				BDA3D21230230E3D001075BB /* HdrColor.cpp in Sources */,
-				BDC05CB02FC59D5F005CCA1C /* GameScene.cpp in Sources */,
+				BDC05CB02FC59D5F005CCA1C /* RenderScene.cpp in Sources */,
 				BD8FB83F2F85112900EE67B4 /* Triangle3D.cpp in Sources */,
 				BD58B0F02F5BB84C0024C670 /* StaticString.cpp in Sources */,
 				BD72C0C52FCADA6A00491766 /* TransformData.cpp in Sources */,

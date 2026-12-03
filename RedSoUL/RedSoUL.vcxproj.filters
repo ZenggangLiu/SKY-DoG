@@ -462,9 +462,6 @@
     <ClInclude Include="Public\SceneGraph\Camera\PerspectiveCamera.hpp">
       <Filter>Public\SceneGraph\Camera</Filter>
     </ClInclude>
-    <ClInclude Include="Public\SceneGraph\GameScene.hpp">
-      <Filter>Public\SceneGraph</Filter>
-    </ClInclude>
     <ClInclude Include="Public\SceneGraph\Geometry\GeometryData.hpp">
       <Filter>Public\SceneGraph\Geometry</Filter>
     </ClInclude>
@@ -487,6 +484,9 @@
       <Filter>Public\SceneGraph\Light</Filter>
     </ClInclude>
     <ClInclude Include="Public\SceneGraph\ObjectMarker.hpp">
+      <Filter>Public\SceneGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="Public\SceneGraph\RenderScene.hpp">
       <Filter>Public\SceneGraph</Filter>
     </ClInclude>
     <ClInclude Include="Public\SceneGraph\SceneObject.hpp">
@@ -665,9 +665,6 @@
     <ClCompile Include="Private\SceneGraph\Camera\PerspectiveCamera.cpp">
       <Filter>Private\SceneGraph\Camera</Filter>
     </ClCompile>
-    <ClCompile Include="Private\SceneGraph\GameScene.cpp">
-      <Filter>Private\SceneGraph</Filter>
-    </ClCompile>
     <ClCompile Include="Private\SceneGraph\Geometry\GeometryData.cpp">
       <Filter>Private\SceneGraph\Geometry</Filter>
     </ClCompile>
@@ -690,6 +687,9 @@
       <Filter>Private\SceneGraph</Filter>
     </ClCompile>
     <ClCompile Include="Private\SceneGraph\ObjectMarker.cpp">
+      <Filter>Private\SceneGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Private\SceneGraph\RenderScene.cpp">
       <Filter>Private\SceneGraph</Filter>
     </ClCompile>
     <ClCompile Include="Private\SceneGraph\SceneObject.cpp">

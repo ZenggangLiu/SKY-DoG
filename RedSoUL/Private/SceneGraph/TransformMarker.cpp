@@ -6,8 +6,8 @@
 #include "Common/CompilerDefines.hpp" /// BUILD_MODE
 #include "Math/MathUtilities.hpp"     /// equal
 #include "Memory/BlockAllocator.hpp"
-#include "SceneGraph/GameScene.hpp"
 #include "SceneGraph/MarkerTypeDepot.hpp"
+#include "SceneGraph/RenderScene.hpp"
 #include "SceneGraph/SceneObject.hpp"
 #include "SceneGraph/TransformData.hpp"
 /// Self header

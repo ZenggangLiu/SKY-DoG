@@ -1,5 +1,6 @@
 /// Library headers
 #include "Assert/RuntimeAssert.hpp"
+#include "SceneGraph/RenderScene.hpp"
 #include "SceneGraph/SceneObject.hpp"
 /// Self header
 #include "SceneGraph/Light/LightMarker.hpp"
@@ -75,11 +76,13 @@ LightMarker::LightMarker (
     m_cast_shadow(does_cast_shadow),
     m_light_type(light_type)
 {
-
+    /// 注册光源
+    m_marker_owner.owner_scene().register_light(m_marker_owner);
 }
 
 
 LightMarker::~LightMarker ()
 {
-
+    /// 注销光源
+    m_marker_owner.owner_scene().unregister_light(m_marker_owner);
 }

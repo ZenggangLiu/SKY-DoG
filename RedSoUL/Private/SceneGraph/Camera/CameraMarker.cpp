@@ -1,5 +1,6 @@
 /// Library headers
 #include "Math/MathUtilities.hpp" /// equal
+#include "SceneGraph/RenderScene.hpp"
 #include "SceneGraph/SceneObject.hpp"
 #include "SceneGraph/TransformMarker.hpp"
 /// Self header
@@ -54,6 +55,9 @@ CameraMarker::CameraMarker (
                 camera_marker->on_world_transform_updated();
             }
         });
+
+    /// 注册照相机
+    m_marker_owner.owner_scene().register_camera(m_marker_owner);
 }
 
 
@@ -61,6 +65,8 @@ CameraMarker::~CameraMarker ()
 {
     /// 注销Transform更新监听
     m_marker_owner.remove_message_observer(TransformMarker::message_id(), this);
+    /// 注销照相机
+    m_marker_owner.owner_scene().unregister_camera(m_marker_owner);
 }
 
 
