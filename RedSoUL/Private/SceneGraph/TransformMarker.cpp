@@ -16,8 +16,7 @@
 
 // MARK: == TransformMarker ==
 /// const MarkerTypeInfo TransformMarker::ms_type_info(...);
-DEFINE_MARKER_TYPE_INFO(
-    TransformMarker, TransformMarker::create, TransformMarker::destroy, false);
+DEFINE_MARKER_TYPE_INFO(TransformMarker, create, destroy, false);
 
 const MessageId TransformMarker::ms_message_id = SceneObject::next_marker_message_id();
 

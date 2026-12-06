@@ -39,7 +39,6 @@
 #include "SceneGraph/TransformType.hpp"
 
 
-class SceneObject;
 class TransformData;
 class TransformMarker;
 
@@ -250,23 +249,24 @@ private:
     static constexpr uint16_t INIT_TRANSFORM_MARKER_COUNT = 100;
 
     /// Marker类型信息
-    static const MarkerTypeInfo ms_type_info;
+    DECLARE_MARKER_TYPE_INFO();
+
     /// 消息Id
-    static const MessageId      ms_message_id;
+    static const MessageId ms_message_id;
 
     // --- CACHED WORLD TRANSFORM --- //
     /// 世界转换矩阵: 本地 --> 世界
-    mutable matrix_3x4    m_world_transform;
+    mutable matrix_3x4     m_world_transform;
 
     // --- HIERARCHY --- //
-    TransformMarker *     m_father_transform;
-    KinderListT           m_kinder_list;
+    TransformMarker *      m_father_transform;
+    KinderListT            m_kinder_list;
 
     // --- LOCAL TRANSFORM --- //
-    TransformData * const m_transform_data;
-    TransformType         m_transform_type;
+    TransformData * const  m_transform_data;
+    TransformType          m_transform_type;
 
     // --- DIRTY FLAG --- //
     /// 标记是否世界变换矩阵失效(Local --> World)
-    mutable bool          m_is_world_transform_dirty;
+    mutable bool           m_is_world_transform_dirty;
 };

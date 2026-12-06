@@ -11,8 +11,7 @@
 #include "SceneGraph/Camera/PerspectiveCamera.hpp"
 
 
-DEFINE_MARKER_TYPE_INFO(
-    PerspectiveCamera, PerspectiveCamera::create, PerspectiveCamera::destroy, false);
+DEFINE_MARKER_TYPE_INFO(PerspectiveCamera, create, destroy, false);
 
 
 float

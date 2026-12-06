@@ -16,6 +16,7 @@
 		BD58B07D2F4ABB780024C670 /* UT_Config.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD58B07B2F4ABB780024C670 /* UT_Config.hpp */; };
 		BD58B0AA2F582F5E0024C670 /* UT_GameLoop.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD58B0A92F582F5E0024C670 /* UT_GameLoop.cpp */; };
 		BD58B0DF2F5B991F0024C670 /* UT_Hashing.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD58B0DE2F5B991F0024C670 /* UT_Hashing.cpp */; };
+		BD6C0002305F000000000002 /* UT_SceneObject.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD6C0001305F000000000001 /* UT_SceneObject.cpp */; };
 		BDA3D20D3022F504001075BB /* UT_ExrFile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDA3D20C3022F504001075BB /* UT_ExrFile.cpp */; };
 		BDA3D23D303D9EC7001075BB /* UT_RenderTexture.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDA3D23B303D9EC7001075BB /* UT_RenderTexture.cpp */; };
 		BDA3D23E303D9EC7001075BB /* UT_RTextureFile.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BDA3D23C303D9EC7001075BB /* UT_RTextureFile.cpp */; };
@@ -50,6 +51,7 @@
 		BD58B07B2F4ABB780024C670 /* UT_Config.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = UT_Config.hpp; path = Case/UT_Config.hpp; sourceTree = "<group>"; };
 		BD58B0A92F582F5E0024C670 /* UT_GameLoop.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = UT_GameLoop.cpp; path = Case/UT_GameLoop.cpp; sourceTree = "<group>"; };
 		BD58B0DE2F5B991F0024C670 /* UT_Hashing.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = UT_Hashing.cpp; path = Case/UT_Hashing.cpp; sourceTree = "<group>"; };
+		BD6C0001305F000000000001 /* UT_SceneObject.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = UT_SceneObject.cpp; path = Case/UT_SceneObject.cpp; sourceTree = "<group>"; };
 		BDA3D20C3022F504001075BB /* UT_ExrFile.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = UT_ExrFile.cpp; path = Case/UT_ExrFile.cpp; sourceTree = "<group>"; };
 		BDA3D23B303D9EC7001075BB /* UT_RenderTexture.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = UT_RenderTexture.cpp; path = Case/UT_RenderTexture.cpp; sourceTree = "<group>"; };
 		BDA3D23C303D9EC7001075BB /* UT_RTextureFile.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = UT_RTextureFile.cpp; path = Case/UT_RTextureFile.cpp; sourceTree = "<group>"; };
@@ -124,6 +126,7 @@
 				BD58B07A2F4ABB780024C670 /* UT_RingBuffer.cpp */,
 				BD3AB8DA2FA29E8F00DC91D1 /* UT_RMeshFile.cpp */,
 				BDA3D23C303D9EC7001075BB /* UT_RTextureFile.cpp */,
+				BD6C0001305F000000000001 /* UT_SceneObject.cpp */,
 				BDA8962F2F74F61200B0683B /* UT_XXTEA.cpp */,
 			);
 			name = Case;
@@ -215,6 +218,7 @@
 				BD58B0782F49C7860024C670 /* UnitTestMain.cpp in Sources */,
 				BDC9CB402F98D8220042BF24 /* UT_NativeDirectory.cpp in Sources */,
 				BDA3D23E303D9EC7001075BB /* UT_RTextureFile.cpp in Sources */,
+				BD6C0002305F000000000002 /* UT_SceneObject.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -9,8 +9,7 @@
 #include "SceneGraph/Geometry/GeometryData.hpp"
 
 
-DEFINE_MARKER_TYPE_INFO(
-    GeometryData, GeometryData::create, GeometryData::destroy, false);
+DEFINE_MARKER_TYPE_INFO(GeometryData, create, destroy, false);
 
 
 RenderMeshIdT

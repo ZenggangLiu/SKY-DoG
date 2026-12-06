@@ -33,9 +33,6 @@
 #include "SceneGraph/ObjectMarker.hpp"
 
 
-class SceneObject;
-
-
 class GeometryData : public ObjectMarker
 {
 public:
@@ -125,7 +122,7 @@ private:
     static constexpr uint16_t INIT_GEOMETRY_COUNT = 100;
 
     /// Marker类型信息
-    static const MarkerTypeInfo ms_type_info;
+    DECLARE_MARKER_TYPE_INFO();
 
     /// NOTE: 如果Geometry为Triangle Mesh, 此Id可能非法
     RenderMeshIdT m_geometry_id;

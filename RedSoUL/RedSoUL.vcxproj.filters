@@ -483,6 +483,9 @@
     <ClInclude Include="Public\SceneGraph\Light\SunLight.hpp">
       <Filter>Public\SceneGraph\Light</Filter>
     </ClInclude>
+    <ClInclude Include="Public\SceneGraph\MarkerTypeInfo.hpp">
+      <Filter>Public\SceneGraph</Filter>
+    </ClInclude>
     <ClInclude Include="Public\SceneGraph\ObjectMarker.hpp">
       <Filter>Public\SceneGraph</Filter>
     </ClInclude>
@@ -684,6 +687,9 @@
       <Filter>Private\SceneGraph\Light</Filter>
     </ClCompile>
     <ClCompile Include="Private\SceneGraph\MarkerTypeDepot.cpp">
+      <Filter>Private\SceneGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="Private\SceneGraph\MarkerTypeInfo.cpp">
       <Filter>Private\SceneGraph</Filter>
     </ClCompile>
     <ClCompile Include="Private\SceneGraph\ObjectMarker.cpp">

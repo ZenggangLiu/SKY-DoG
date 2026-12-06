@@ -35,6 +35,8 @@
 #define RENDER_TEXTURE_FILE_CHECKING        1
 /// 检查Ring Buffer
 #define RING_BUFFER_CHECKING                1
+/// 检查SceneObject Marker的添加与查询
+#define SCENE_OBJECT_CHECKING               1
 /// 检查XXTEA编码/解码
 #define XXTEA_CODEC_CHECKING                1
 

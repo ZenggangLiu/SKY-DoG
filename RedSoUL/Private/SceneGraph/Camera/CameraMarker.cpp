@@ -1,10 +1,14 @@
 /// Library headers
 #include "Math/MathUtilities.hpp" /// equal
+#include "SceneGraph/MarkerTypeDepot.hpp"
 #include "SceneGraph/RenderScene.hpp"
 #include "SceneGraph/SceneObject.hpp"
 #include "SceneGraph/TransformMarker.hpp"
 /// Self header
 #include "SceneGraph/Camera/CameraMarker.hpp"
+
+
+DEFINE_ABSTRACT_MARKER_TYPE_INFO(CameraMarker, false);
 
 
 CameraType

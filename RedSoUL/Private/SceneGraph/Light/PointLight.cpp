@@ -7,8 +7,7 @@
 #include "SceneGraph/Light/PointLight.hpp"
 
 
-DEFINE_MARKER_TYPE_INFO(
-    PointLight, PointLight::create, PointLight::destroy, false);
+DEFINE_MARKER_TYPE_INFO(PointLight, create, destroy, false);
 
 
 ObjectMarker *

@@ -69,6 +69,10 @@
 		BD1F52F630ADB90B00FD10A0 /* TextureUtilities.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD1F52F430ADB90B00FD10A0 /* TextureUtilities.cpp */; };
 		BD1F52F830BEBD8300FD10A0 /* RenderScene.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */; };
 		BD1F52F930BEBD8300FD10A0 /* RenderScene.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */; };
+		BD1F52FB30C3A6DE00FD10A0 /* MarkerTypeInfo.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD1F52FA30C3A6DD00FD10A0 /* MarkerTypeInfo.hpp */; };
+		BD1F52FC30C3A6DF00FD10A0 /* MarkerTypeInfo.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD1F52FA30C3A6DD00FD10A0 /* MarkerTypeInfo.hpp */; };
+		BD1F52FE30C3AA8200FD10A0 /* MarkerTypeInfo.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD1F52FD30C3AA8200FD10A0 /* MarkerTypeInfo.cpp */; };
+		BD1F52FF30C3AA8200FD10A0 /* MarkerTypeInfo.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BD1F52FD30C3AA8200FD10A0 /* MarkerTypeInfo.cpp */; };
 		BD326EC72F3B32F0007EE8EC /* CommonDefines.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD326EC42F3B32F0007EE8EC /* CommonDefines.hpp */; };
 		BD326ECC2F3BFC80007EE8EC /* CommonDefines.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD326EC42F3B32F0007EE8EC /* CommonDefines.hpp */; };
 		BD326ED82F3C24A5007EE8EC /* RuntimeAssert.hpp in Headers */ = {isa = PBXBuildFile; fileRef = BD326ED72F3C24A5007EE8EC /* RuntimeAssert.hpp */; };
@@ -439,6 +443,8 @@
 		BD1F52F130ABF67400FD10A0 /* HashUtilities.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = HashUtilities.cpp; path = Private/Hashing/HashUtilities.cpp; sourceTree = "<group>"; };
 		BD1F52F430ADB90B00FD10A0 /* TextureUtilities.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = TextureUtilities.cpp; path = Private/Render/TextureUtilities.cpp; sourceTree = "<group>"; };
 		BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = RenderScene.hpp; path = Public/SceneGraph/RenderScene.hpp; sourceTree = "<group>"; };
+		BD1F52FA30C3A6DD00FD10A0 /* MarkerTypeInfo.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = MarkerTypeInfo.hpp; path = Public/SceneGraph/MarkerTypeInfo.hpp; sourceTree = "<group>"; };
+		BD1F52FD30C3AA8200FD10A0 /* MarkerTypeInfo.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; lineEnding = 0; name = MarkerTypeInfo.cpp; path = Private/SceneGraph/MarkerTypeInfo.cpp; sourceTree = "<group>"; };
 		BD326EC42F3B32F0007EE8EC /* CommonDefines.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = CommonDefines.hpp; path = Public/Common/CommonDefines.hpp; sourceTree = "<group>"; };
 		BD326ED72F3C24A5007EE8EC /* RuntimeAssert.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = RuntimeAssert.hpp; path = Public/Assert/RuntimeAssert.hpp; sourceTree = "<group>"; };
 		BD326EDA2F3C2625007EE8EC /* CompilerDefines.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; lineEnding = 0; name = CompilerDefines.hpp; path = Public/Common/CompilerDefines.hpp; sourceTree = "<group>"; };
@@ -759,6 +765,7 @@
 				BD72C0CC2FD2E38900491766 /* Camera */,
 				BDB47A93304ECB6900BE2867 /* Geometry */,
 				BDA3D1B62FFA5FC9001075BB /* Light */,
+				BD1F52FA30C3A6DD00FD10A0 /* MarkerTypeInfo.hpp */,
 				BD5510002FB91E0000110001 /* ObjectMarker.hpp */,
 				BD1F52F730BEBD8300FD10A0 /* RenderScene.hpp */,
 				BD5510032FB91E0000110001 /* SceneObject.hpp */,
@@ -778,6 +785,7 @@
 				BDC05CAF2FC59D5F005CCA1C /* RenderScene.cpp */,
 				BD54E2252FC07755009DBD8C /* MarkerTypeDepot.hpp */,
 				BD54E2282FC1606B009DBD8C /* MarkerTypeDepot.cpp */,
+				BD1F52FD30C3AA8200FD10A0 /* MarkerTypeInfo.cpp */,
 				BDC05CB22FC59E16005CCA1C /* ObjectMarker.cpp */,
 				BD55100F2FB91E0000110001 /* SceneObject.cpp */,
 				BD72C0C42FCADA6A00491766 /* TransformData.hpp */,
@@ -1254,6 +1262,7 @@
 				BDA3D1C830010DCA001075BB /* SunLight.hpp in Headers */,
 				BDD403502F9301BD0019BE16 /* GameMainLoop.hpp in Headers */,
 				BD72C0CE2FD2E39D00491766 /* CameraType.hpp in Headers */,
+				BD1F52FB30C3A6DE00FD10A0 /* MarkerTypeInfo.hpp in Headers */,
 				BD326EDE2F3C40A5007EE8EC /* PlatformDefines.hpp in Headers */,
 				BD0E41282F7BC83D00CFA766 /* Matrix4x4.hpp in Headers */,
 				BDC9CB1F2F978A680042BF24 /* Layout_Pos_Colr_Norm.hpp in Headers */,
@@ -1385,6 +1394,7 @@
 				BDA3D1C930010DCA001075BB /* SunLight.hpp in Headers */,
 				BDD403512F9301BD0019BE16 /* GameMainLoop.hpp in Headers */,
 				BD72C0CF2FD2E39E00491766 /* CameraType.hpp in Headers */,
+				BD1F52FC30C3A6DF00FD10A0 /* MarkerTypeInfo.hpp in Headers */,
 				BD326EDF2F3C40A5007EE8EC /* PlatformDefines.hpp in Headers */,
 				BD0E41292F7BC83D00CFA766 /* Matrix4x4.hpp in Headers */,
 				BDC9CB202F978A680042BF24 /* Layout_Pos_Colr_Norm.hpp in Headers */,
@@ -1601,6 +1611,7 @@
 				BD5510142FB91E0000110001 /* TransformMarker.cpp in Sources */,
 				BDD403552F93519C0019BE16 /* ApplNativeDirectory.mm in Sources */,
 				BD0E410E2F778E4A00CFA766 /* Float2D.cpp in Sources */,
+				BD1F52FF30C3AA8200FD10A0 /* MarkerTypeInfo.cpp in Sources */,
 				BDC9CB092F94DE020042BF24 /* NativeWriteStream.cpp in Sources */,
 				BDC9CB312F978BC80042BF24 /* PpmFile.cpp in Sources */,
 				BD326F3A2F4958CE007EE8EC /* RingBuffer.cpp in Sources */,
@@ -1677,6 +1688,7 @@
 				BD5510132FB91E0000110001 /* TransformMarker.cpp in Sources */,
 				BDD403542F93519C0019BE16 /* ApplNativeDirectory.mm in Sources */,
 				BD0E410D2F778E4A00CFA766 /* Float2D.cpp in Sources */,
+				BD1F52FE30C3AA8200FD10A0 /* MarkerTypeInfo.cpp in Sources */,
 				BDC9CB082F94DE020042BF24 /* NativeWriteStream.cpp in Sources */,
 				BDC9CB302F978BC80042BF24 /* PpmFile.cpp in Sources */,
 				BD326F392F4958CE007EE8EC /* RingBuffer.cpp in Sources */,

@@ -117,7 +117,8 @@ private:
         const OrthogonalCamera &) = delete;
 
 private:
-    static const MarkerTypeInfo ms_type_info;
+    /// Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 
     /// 可视长方体的宽度(相机空间, 沿X轴)
     float m_view_volume_width;

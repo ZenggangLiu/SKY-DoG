@@ -16,15 +16,14 @@ const MarkerTypeInfo *
 MarkerTypeDepot::type_info (
     const StaticStringIdT marker_name_id) const
 {
-    const MarkerTypeTableT::const_iterator marker_info =
-        m_type_table.find(marker_name_id);
-    if (marker_info == m_type_table.end())
+    const auto found_type_info = m_type_table.find(marker_name_id);
+    if (found_type_info == m_type_table.end())
     {
         return nullptr;
     }
     else
     {
-        return marker_info->second;
+        return found_type_info->second;
     }
 }
 
@@ -34,8 +33,7 @@ MarkerTypeDepot::register_type (
     const StaticStringIdT  marker_name_id,
     const MarkerTypeInfo & marker_type_info)
 {
-    const auto marker_info = m_type_table.find(marker_name_id);
-    if (marker_info == m_type_table.end())
+    if (m_type_table.find(marker_name_id) == m_type_table.end())
     {
         m_type_table.emplace(marker_name_id, &marker_type_info);
     }

@@ -148,5 +148,6 @@ private:
     update_sun_Le();
 
 private:
-    static const MarkerTypeInfo ms_type_info;
+    /// Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 };

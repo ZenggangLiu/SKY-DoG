@@ -33,9 +33,6 @@
 #include "SceneGraph/Light/RangedLight.hpp"
 
 
-class SceneObject;
-
-
 /// 点光源:
 ///
 /// Eye👀__             💡BULB
@@ -196,5 +193,6 @@ private:
     /// 起始的点光源个数
     static constexpr uint16_t INIT_POINT_LIGHT_COUNT = 10;
 
-    static const MarkerTypeInfo ms_type_info;
+    /// Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 };

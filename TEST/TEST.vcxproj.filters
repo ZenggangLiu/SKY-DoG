@@ -38,10 +38,10 @@
     <ClCompile Include="Case\UT_NativeReadWriteStream.cpp">
       <Filter>Case</Filter>
     </ClCompile>
-    <ClCompile Include="Case\UT_PpmFile.cpp">
+    <ClCompile Include="Case\UT_PlyFile.cpp">
       <Filter>Case</Filter>
     </ClCompile>
-    <ClCompile Include="Case\UT_PlyFile.cpp">
+    <ClCompile Include="Case\UT_PpmFile.cpp">
       <Filter>Case</Filter>
     </ClCompile>
     <ClCompile Include="Case\UT_RandomNumber.cpp">
@@ -50,13 +50,16 @@
     <ClCompile Include="Case\UT_RenderTexture.cpp">
       <Filter>Case</Filter>
     </ClCompile>
-    <ClCompile Include="Case\UT_RTextureFile.cpp">
-      <Filter>Case</Filter>
-    </ClCompile>
     <ClCompile Include="Case\UT_RingBuffer.cpp">
       <Filter>Case</Filter>
     </ClCompile>
     <ClCompile Include="Case\UT_RMeshFile.cpp">
+      <Filter>Case</Filter>
+    </ClCompile>
+    <ClCompile Include="Case\UT_RTextureFile.cpp">
+      <Filter>Case</Filter>
+    </ClCompile>
+    <ClCompile Include="Case\UT_SceneObject.cpp">
       <Filter>Case</Filter>
     </ClCompile>
     <ClCompile Include="Case\UT_XXTEA.cpp">

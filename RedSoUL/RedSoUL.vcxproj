@@ -123,6 +123,7 @@
     <ClInclude Include="Public\SceneGraph\Light\RangedLight.hpp" />
     <ClInclude Include="Public\SceneGraph\Light\SpotLight.hpp" />
     <ClInclude Include="Public\SceneGraph\Light\SunLight.hpp" />
+    <ClInclude Include="Public\SceneGraph\MarkerTypeInfo.hpp" />
     <ClInclude Include="Public\SceneGraph\ObjectMarker.hpp" />
     <ClInclude Include="Public\SceneGraph\RenderScene.hpp" />
     <ClInclude Include="Public\SceneGraph\SceneObject.hpp" />
@@ -192,6 +193,7 @@
     <ClCompile Include="Private\SceneGraph\Light\SpotLight.cpp" />
     <ClCompile Include="Private\SceneGraph\Light\SunLight.cpp" />
     <ClCompile Include="Private\SceneGraph\MarkerTypeDepot.cpp" />
+    <ClCompile Include="Private\SceneGraph\MarkerTypeInfo.cpp" />
     <ClCompile Include="Private\SceneGraph\ObjectMarker.cpp" />
     <ClCompile Include="Private\SceneGraph\RenderScene.cpp" />
     <ClCompile Include="Private\SceneGraph\SceneObject.cpp" />

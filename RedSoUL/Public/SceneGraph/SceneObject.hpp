@@ -78,15 +78,15 @@ public:
     typedef void (*MessageFunction)(
         const MessageId message_id, ObjectMarker * const marker_object);
 
-    /// 获取指定属性
+    /// 获取指定类型(或其子类型)的属性实例
     ///
     /// @return
     ///     第一个指定类型的属性实例, 如果此物体有此属性
     ///     nullptr,              如果此物体无此属性
     ///
     /// 使用方法:
-    /// TransformMarker * const transform =
-    ///     scene_object->find_marker<TransformMarker>();
+    /// LightMarker * const light =
+    ///     scene_object->find_marker<LightMarker>();
     template < typename MarkerType >
     INLINE_FUNCTION
     const MarkerType *
@@ -112,8 +112,8 @@ public:
     ///     nullptr,       如果失败
     ///
     /// 使用方法:
-    /// PerspectiveCamera * const camera =
-    ///     scene_object->add_marker<PerspectiveCamera>();
+    /// SpotLight * const new_light =
+    ///     scene_object->add_marker<SpotLight>();
     template < typename MarkerType >
     INLINE_FUNCTION
     MarkerType *
@@ -208,7 +208,7 @@ private:
     SceneObject & operator = (
         const SceneObject &) = delete;
 
-    /// 获取指定类型的属性实例
+    /// 获取指定类型(或其子类型)的属性实例
     ///
     /// @param[in]  name_id
     ///     Marker类型名称的Id

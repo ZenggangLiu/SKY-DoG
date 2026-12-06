@@ -37,7 +37,6 @@
 #include "Text/StaticStringId.hpp"
 
 
-class SceneObject;
 class TransformMarker;
 
 
@@ -61,7 +60,12 @@ public:
 
 
 protected:
+    friend class SceneObject;
+
     typedef ObjectMarker SuperT;
+
+    /// 抽象Camera Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 
     CameraMarker (
         SceneObject &         marker_owner,

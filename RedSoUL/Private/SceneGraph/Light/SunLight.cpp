@@ -10,8 +10,7 @@
 #include "SceneGraph/Light/SunLight.hpp"
 
 
-DEFINE_MARKER_TYPE_INFO(
-    SunLight, SunLight::create, SunLight::destroy, false);
+DEFINE_MARKER_TYPE_INFO(SunLight, create, destroy, false);
 
 
 float_3

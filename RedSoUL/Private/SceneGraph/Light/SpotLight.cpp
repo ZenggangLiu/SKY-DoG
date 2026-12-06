@@ -9,8 +9,7 @@
 #include "SceneGraph/Light/SpotLight.hpp"
 
 
-DEFINE_MARKER_TYPE_INFO(
-    SpotLight, SpotLight::create, SpotLight::destroy, false);
+DEFINE_MARKER_TYPE_INFO(SpotLight, create, destroy, false);
 
 
 float

@@ -7,8 +7,7 @@
 #include "SceneGraph/Camera/OrthogonalCamera.hpp"
 
 
-DEFINE_MARKER_TYPE_INFO(
-    OrthogonalCamera, OrthogonalCamera::create, OrthogonalCamera::destroy, false);
+DEFINE_MARKER_TYPE_INFO(OrthogonalCamera, create, destroy, false);
 
 
 float

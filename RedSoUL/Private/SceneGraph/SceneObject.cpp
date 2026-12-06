@@ -208,19 +208,21 @@ const ObjectMarker *
 SceneObject::find_marker_with_nameid (
     const StaticStringIdT name_id) const
 {
+    /// LightMarker * const first_light = scene_object->find_marker<LightMarker>();
+    /// --> find_marker_with_nameid(LightMarker::MarkerTypeInfo::name_id)
+    ///
     const ObjectMarker * found_marker = nullptr;
 
     if (name_id.is_valid())
     {
+        /// 遍历当前SceneObject的所有Marker, 检查是否为指定类型(ISA)
         for (const auto marker : m_marker_list)
         {
-            /// 获取当前Marker的TypeInfo
-            const MarkerTypeInfo * const marker_info =
+            const MarkerTypeInfo * const marker_type_info =
                 MarkerTypeDepot::ref().type_info(marker->m_marker_name_id);
-            if (marker_info)
+            if (marker_type_info)
             {
-                /// 当前Marker为指定类型或者其子类
-                if (marker_info->isa(name_id))
+                if (marker_type_info->isa(name_id))
                 {
                     found_marker = marker;
                     break;
@@ -233,6 +235,11 @@ SceneObject::find_marker_with_nameid (
             }
         }
     }
+    else
+    {
+        RUNTIME_ASSERT(false, "Given marker does not have a valid name!!");
+    }
+
     return found_marker;
 }
 
@@ -250,35 +257,49 @@ ObjectMarker *
 SceneObject::add_marker_with_nameid (
     const StaticStringIdT name_id)
 {
-    /// 先判断是否此类Marker已经存在
-    ObjectMarker * const exist_marker = find_marker_with_nameid(name_id);
-    if (exist_marker)
+    /// SpotLight * const new_light = scene_object->add_marker<SpotLight>();
+    /// --> add_marker_with_nameid(SpotLight::MarkerTypeInfo::name_id)
+    ///
+    /// 新创建的Marker实例
+    ObjectMarker * new_marker = nullptr;
+
+    /// 获取准备添加的Marker类型信息
+    const MarkerTypeInfo * type_info = MarkerTypeDepot::ref().type_info(name_id);
+    if (type_info)
     {
-        /// 获取对应的TypeInfo
-        const MarkerTypeInfo * const marker_info =
-            MarkerTypeDepot::ref().type_info(name_id);
-        if (marker_info)
+        bool can_create_marker = true;
+        while (type_info)
         {
-            if (marker_info->not_support_multiple())
+            /// 先判断当前SceneObject是否有指定类型(ISA)的Marker
+            ObjectMarker * const existing_marker =
+                find_marker_with_nameid(type_info->marker_name_id());
+            /// 如果有指定类型的Marker: 判断是否指定类型支持多个Marker实例
+            if (existing_marker)
             {
-                RUNTIME_ASSERT(false,
-                               "Can not create multiple instances of this Marker!!");
-                return exist_marker;
+                can_create_marker = type_info->support_multiple();
+                break;
+            }
+            else
+            {
+                /// 检查当前SceneObject的所有Marker, 是否为指定类型子类的类型(ISA(SUPER))
+                type_info = type_info->super_type_info();
             }
         }
-        else
+
+        if (can_create_marker)
         {
-            RUNTIME_ASSERT(false, "Marker does not have a type info!!");
-            return nullptr;
+            /// 创建新的Marker实例
+            new_marker = MarkerTypeDepot::ref().create_marker(*this, name_id);
+            RUNTIME_ASSERT(new_marker, "Can not create a new marker!!");
+            if (new_marker)
+            {
+                m_marker_list.push_back(new_marker);
+            }
         }
     }
-
-    /// 创建新的Marker实例
-    ObjectMarker * const marker = MarkerTypeDepot::ref().create_marker(*this, name_id);
-    RUNTIME_ASSERT(marker, "Can not create new marker!!");
-    if (marker)
+    else
     {
-        m_marker_list.push_back(marker);
+        RUNTIME_ASSERT(false, "Given marker does not have a type info!!");
     }
-    return marker;
+    return new_marker;
 }

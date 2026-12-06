@@ -42,17 +42,63 @@ class SceneObject;
 
 
 #if (BUILD_MODE == DEBUG_BUILD_MODE)
+    /// 定义Marker的根类型信息: 无Create/Destroy函数
+    #define DEFINE_ROOT_MARKER_TYPE_INFO(marker_class) \
+    const MarkerTypeInfo marker_class::ms_type_info \
+    { \
+        STRINGIFY(marker_class), nullptr, \
+        nullptr, nullptr, \
+        true \
+    };
+
+    /// 定义抽象Marker类型信息: 无Create/Destroy函数
+    #define DEFINE_ABSTRACT_MARKER_TYPE_INFO( \
+        marker_class, support_multiple) \
+    const MarkerTypeInfo marker_class::ms_type_info \
+    { \
+        STRINGIFY(marker_class), &marker_class::SuperT::ms_type_info, \
+        nullptr, nullptr, \
+        support_multiple \
+    };
+
     #define DEFINE_MARKER_TYPE_INFO( \
-        marker_class, create_func, destroy_func, support_multi) \
-    const MarkerTypeInfo marker_class::ms_type_info( \
-        STRINGIFY(marker_class), \
-        create_func, destroy_func, support_multi);
+        marker_class, create_func, destroy_func, support_multiple) \
+    const MarkerTypeInfo marker_class::ms_type_info \
+    { \
+        STRINGIFY(marker_class), &marker_class::SuperT::ms_type_info, \
+        &marker_class::create_func, &marker_class::destroy_func, \
+        support_multiple \
+    };
 #else
-    #define DEFINE_MARKER_TYPE_INFO( \
-        marker_class, create_func, destroy_func, support_multi) \
-    const MarkerTypeInfo marker_class::ms_type_info( \
+    /// 定义Marker的根类型信息: 无Create/Destroy函数
+    #define DEFINE_ROOT_MARKER_TYPE_INFO(marker_class) \
+    const MarkerTypeInfo marker_class::ms_type_info \
+    { \
+        StaticStringIdT::buildtime_id(STRINGIFY(marker_class)), nullptr, \
+        nullptr, nullptr, \
+        true \
+    };
+
+    /// 定义抽象Marker类型信息: 无Create/Destroy函数
+    #define DEFINE_ABSTRACT_MARKER_TYPE_INFO( \
+        marker_class, support_multiple) \
+    const MarkerTypeInfo marker_class::ms_type_info \
+    { \
         StaticStringIdT::buildtime_id(STRINGIFY(marker_class)), \
-        create_func, destroy_func, support_multi);
+        &marker_class::SuperT::ms_type_info, \
+        nullptr, nullptr, \
+        support_multiple \
+    };
+
+    #define DEFINE_MARKER_TYPE_INFO( \
+        marker_class, create_func, destroy_func, support_multiple) \
+    const MarkerTypeInfo marker_class::ms_type_info \
+    { \
+        StaticStringIdT::buildtime_id(STRINGIFY(marker_class)), \
+        &marker_class::SuperT::ms_type_info, \
+        &marker_class::create_func, &marker_class::destroy_func, \
+        support_multiple \
+    };
 #endif
 
 

@@ -35,12 +35,15 @@
 #include "Text/StaticStringId.hpp"
 
 
-class SceneObject;
 class TransformMarker;
 
 
 class LightMarker : public ObjectMarker
 {
+private:
+    friend class SceneObject;
+
+
 public:
     /// 获取光源类型
     LightType
@@ -71,6 +74,9 @@ public:
 
 protected:
     typedef ObjectMarker SuperT;
+
+    /// 抽象Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 
     LightMarker (
         SceneObject &         marker_owner,

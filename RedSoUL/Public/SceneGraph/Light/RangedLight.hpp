@@ -34,9 +34,6 @@
 #include "Text/StaticStringId.hpp"
 
 
-class SceneObject;
-
-
 /// 区域光源(带有基于点P到光源L距离d的衰减函数A(d)的光源):
 ///
 /// Eye👀__             💡L
@@ -83,6 +80,9 @@ protected:
 
 
 protected:
+    /// 抽象Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
+
     /// 衰减函数:
     ///
     ///                d*d

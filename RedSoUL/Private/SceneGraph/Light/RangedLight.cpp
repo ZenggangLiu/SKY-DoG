@@ -1,7 +1,11 @@
 /// Library headers
 #include "Assert/RuntimeAssert.hpp"
+#include "SceneGraph/MarkerTypeDepot.hpp"
 /// Self header
 #include "SceneGraph/Light/RangedLight.hpp"
+
+
+DEFINE_ABSTRACT_MARKER_TYPE_INFO(RangedLight, false);
 
 
 float

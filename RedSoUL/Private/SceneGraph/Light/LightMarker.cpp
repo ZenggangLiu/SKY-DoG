@@ -1,9 +1,13 @@
 /// Library headers
 #include "Assert/RuntimeAssert.hpp"
+#include "SceneGraph/MarkerTypeDepot.hpp"
 #include "SceneGraph/RenderScene.hpp"
 #include "SceneGraph/SceneObject.hpp"
 /// Self header
 #include "SceneGraph/Light/LightMarker.hpp"
+
+
+DEFINE_ABSTRACT_MARKER_TYPE_INFO(LightMarker, false);
 
 
 LightType

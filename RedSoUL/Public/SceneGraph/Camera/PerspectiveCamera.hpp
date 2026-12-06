@@ -109,7 +109,8 @@ private:
         const PerspectiveCamera &) = delete;
 
 private:
-    static const MarkerTypeInfo ms_type_info;
+    /// Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 
     /// 水平Fov(角度衡量)
     float m_field_of_view;

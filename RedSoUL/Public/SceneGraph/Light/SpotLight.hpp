@@ -33,9 +33,6 @@
 #include "SceneGraph/Light/RangedLight.hpp"
 
 
-class SceneObject;
-
-
 /// 聚光灯光源:
 ///
 /// Eye👀__              🔦TORCH
@@ -154,7 +151,8 @@ private:
     /// 起始的点光源个数
     static constexpr uint16_t INIT_POINT_LIGHT_COUNT = 10;
 
-    static const MarkerTypeInfo ms_type_info;
+    /// Marker类型信息
+    DECLARE_MARKER_TYPE_INFO();
 
     /// Intensity分布函数 λ(ω):
     ///

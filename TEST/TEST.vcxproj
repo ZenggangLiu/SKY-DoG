@@ -17,18 +17,19 @@
   <ItemGroup>
     <ClCompile Include="Case\UT_BlockAllocator.cpp" />
     <ClCompile Include="Case\UT_ExrFile.cpp" />
-    <ClCompile Include="Case\UT_NativeDirectory.cpp" />
     <ClCompile Include="Case\UT_GameLoop.cpp" />
     <ClCompile Include="Case\UT_Hashing.cpp" />
     <ClCompile Include="Case\UT_MathUtility.cpp" />
+    <ClCompile Include="Case\UT_NativeDirectory.cpp" />
+    <ClCompile Include="Case\UT_NativeReadWriteStream.cpp" />
     <ClCompile Include="Case\UT_PlyFile.cpp" />
     <ClCompile Include="Case\UT_PpmFile.cpp" />
     <ClCompile Include="Case\UT_RandomNumber.cpp" />
-    <ClCompile Include="Case\UT_NativeReadWriteStream.cpp" />
     <ClCompile Include="Case\UT_RenderTexture.cpp" />
-    <ClCompile Include="Case\UT_RTextureFile.cpp" />
     <ClCompile Include="Case\UT_RingBuffer.cpp" />
     <ClCompile Include="Case\UT_RMeshFile.cpp" />
+    <ClCompile Include="Case\UT_RTextureFile.cpp" />
+    <ClCompile Include="Case\UT_SceneObject.cpp" />
     <ClCompile Include="Case\UT_XXTEA.cpp" />
     <ClCompile Include="UnitTestMain.cpp" />
   </ItemGroup>
